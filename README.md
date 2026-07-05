@@ -6,7 +6,7 @@ CS student at the University of Bristol (2025–2028), building projects to deve
 
 ## Projects
 
-### [CaliX](https://github.com/arjunca24/CaliX) — [Live Deployment](https://cali-x-one.vercel.app)
+### [CaliX](https://github.com/arjunca24/CaliX)
 Browser-based AI exercise form checker. MediaPipe runs pose detection via WebAssembly entirely client-side — no server, no uploads. Counts reps automatically using a phase detection state machine and gives post-rep feedback from elbow angle (dot product method) and body alignment data.
 `Next.js 16` `React 19` `TypeScript` `MediaPipe` `Tailwind CSS`
 
